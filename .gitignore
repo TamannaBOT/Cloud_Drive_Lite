@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.local/
+venv/
+.env/
+
+# Streamlit
+.streamlit/
+
+# SSH
+.ssh/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+
